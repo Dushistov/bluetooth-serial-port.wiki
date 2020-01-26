@@ -1,1 +1,1 @@
-Welcome to the bluetooth-serial-port wiki!
+Welcome to the bluetooth-serial-port wiki. Code for some common examples might be added to this wiki. 
